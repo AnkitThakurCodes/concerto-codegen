@@ -51,7 +51,7 @@ const benchmarkModelGenerator = new BenchmarkModelGenerator();
 const generated = benchmarkModelGenerator.generateConcertoModels({
     generateUpToSize: 10000, // Target upper limit of growth in bytes
     growBy: 'properties', // Element type by which the model should grow
-    nProperties: 5, // Number of declarations in the model
+    nDeclarations: 5, // Number of declarations in the model
 });
 ```
 
